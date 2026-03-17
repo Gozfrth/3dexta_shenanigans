@@ -33,7 +33,7 @@ from router import classify_query
 # Config
 # ---------------------------------------------------------------------------
 
-OPENSCAD = False  # If True, skip Text2CAD pipeline and generate OpenSCAD code via LLM instead
+OPENSCAD = True  # If True, skip Text2CAD pipeline and generate OpenSCAD code via LLM instead
 
 TEXT2CAD_API     = "http://localhost:5002/text2cad"
 OPENROUTER_KEY   = os.environ.get("OPENROUTER_API_KEY", "")
